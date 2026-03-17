@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Prayer Timings App</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container-fluid">
+    <div class="container" id="container">
+     <h1>NAMAZ TIMINGS</h1>
+     <div>
+        <input type="text" id="inp" placeholder="Enter city">
+        <table>
+            <thead> 
+                <tr>
+                    <td>#</td>
+                    <td>NAMAZ</td>
+                    <td>Time</td>
+                    <td>status</td>
+                    
+                </tr>
+                </thead>
+                <tbody id="table-tr-inn">
+                      <tr>
+                    <td colspan="5" style="text-align: center; display: none" id="loading-td">
+                        <img src="https://i.sstatic.net/kOnzy.gif" height="100px">
+                    </td>
+                   
+                 </tr>
+                
+            </tbody>
+        </table>
+     </div>
+    </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

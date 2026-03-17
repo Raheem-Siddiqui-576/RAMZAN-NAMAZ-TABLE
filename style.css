@@ -1,0 +1,43 @@
+body {
+  background-image: url(assests/ramadan-kareem-greeting-card-template-vector-35025878.avif);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+#container{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+h1{
+color: #0b3c5d;
+  font-weight: 700;
+  letter-spacing: 2px;
+text-align: center;
+}
+input{
+    width: 25%;
+    display: block;
+    margin: 10px auto;
+
+}
+table{
+   border: 1px solid #cbd5e1;
+    background-color: #ffffff;
+    width: 50%;
+    margin: 0px auto;
+}
+table tr td{
+     background-color: #f1f7fb;
+  border: 1px solid #d0d7de;
+   padding:10px 35px;
+  color: #1f2933;
+}
+table tr:hover{
+     background-color: #f1f7ff;
+}
+table tr td p{
+     color: #444;
+  font-size: 15px;
+  line-height: 1.6;
+}
